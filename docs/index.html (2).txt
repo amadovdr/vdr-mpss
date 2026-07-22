@@ -1,0 +1,20 @@
+C:\Users\USER\Desktop\vdr-mpss\
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Data Room – MPSS Battery Systems</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <h1>MPSS Virtual Data Room</h1>
+  <p>Welcome to the MPSS VDR.</p>
+
+  <h2>Documents</h2>
+  <ul>
+    <li><a href="docs/VDR-ES-MPSS.pdf" download>Download VDR-ES-MPSS.pdf</a></li>
+    <li><a href="docs/GOI-1-5.pdf" download>Download GOI-1-5.pdf</a></li>
+  </ul>
+</body>
+</html>
